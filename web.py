@@ -46,14 +46,14 @@ BLOCS = {
     ],
     
     "Indices actions": [
-        ("MSCI WORLD",         "^990100-USD-STRD",     "DCAM",          "DCAM.PA"),
+        ("MSCI WORLD (ou URTH)",         "^990100-USD-STRD",     "DCAM",          "DCAM.PA"),
         ("SP500",         "^GSPC",     "PSP5",          "PSP5.PA"),
         ("NDQ",           "^NDX",      "PUST",          "PUST.PA"),
         ("DJI",           "^DJI",      "PDJE",          "PDJE.PA"),
         ("RUSSELL 2000 (RUT (ou IWM))",  "^RUT",      "RS2K",          "RS2K.PA"),  
         ("EURO STOXX 50", "^STOXX50E", "MFED",          "MFED.PA"),    
         ("DAX",           "^GDAXI",    "CG1 (DAX)",     "CG1.PA"),
-        ("CAC 40 (dividendes non réinvestis)",   "^FCHI",  "CACC (CAC GR)", "CACC.PA"),
+        ("CAC 40 (div non réinvestis)",   "^FCHI",  "CACC (CAC GR)", "CACC.PA"),
         ("GRE",           "GRE.PA",    "INR",     "INR.PA"),
         ("Emergents (EUNM)", "EUNM.DE",    "Immo Europe PMEH",     "PMEH.PA"),
         
