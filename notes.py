@@ -20,8 +20,14 @@ MEMO = """
 Si -20%/+haut du trimestre alors réinvestir sur 10 semaines.
 Si cassure de trendline => alléger.
 Quand tout est euphorique, il faut sortir. Dans la panique, il faut entrer.
+
 Etre en position que quand tendance haussière, sinon le monétaire rapporte mieux !
 En range, on gagne plus d'argent sur du monétaire que sur des actifs qui stagnent.
+
+MM200j = MM10mois
+Jeremy Siegel : acheter quand l'indice passe au moins 1 % au-dessus de sa MM200, on vend quand il passe au moins 1 % en dessous.
+Sur l'or et le Bitcoin, la règle est moins efficace. L'or baisse plus lentement et sans grands krachs, et le Bitcoin chute parfois si vite que la moyenne mobile réagit trop tard. 
+Limites MM200 : faux signaux, retard sur rebonds en V, marchés sans grands krach
 
 (Notes manuelles (alertes, mémo, notes) à écrire dans notes.py)
 (Notes concernant le renouvellement du jeton "actualiser" dans notes.py)
@@ -29,10 +35,10 @@ En range, on gagne plus d'argent sur du monétaire que sur des actifs qui stagne
 
 # Fundsmith : utilisé seulement si le site refuse la requête automatique.
 # À mettre à jour une fois par mois.
-FUNDSMITH_MOIS = "Octobre 2026"
+FUNDSMITH_MOIS = "Novembre 2026"
 FUNDSMITH_TOP10 = ["Waters", "Visa", "Mastercard", "Amadeus", "Veeva Systems",
                    "Stryker", "L'Oréal", "Yum! Brands", "Church & Dwight", "Sage"]
-FUNDSMITH_COMMENTAIRE = """There were no outright sales or purchases of holdings made in the month. The top 5 contributors in the month were Sage, Mastercard, Visa, Church & Dwight and Veeva Systems. The top 5 detractors were Fortinet, Meta Platforms, Alphabet, TSMC and Legrand."""
+FUNDSMITH_COMMENTAIRE = """We began buying a new position for the fund, the name of which will be revealed when we have accumulated our desired weighting. The top 5 contributors in the month were Stryker, IDEXX, Amadeus, AppLovin and Yum! Brands. The top 5 detractors were Veeva Systems, Philip Morris, TSMC, Texas Instruments and Microsoft."""
 
 # =====================================================
 # RENOUVELER LE JETON DU BOUTON "ACTUALISER" (tous les ~90 jours)
